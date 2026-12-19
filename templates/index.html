@@ -1,0 +1,90 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <title>Блог о моих достижениях и навыках</title>
+    <link rel="stylesheet" href="{{ url_for('static', filename='style.css') }}">
+</head>
+<body>
+    <header class="header">
+        <h1>Блог о моих достижениях и навыках</h1>
+        <p class="subtitle">Учебное портфолио и прогресс по дисциплине</p>
+    </header>
+
+    <main class="container">
+        <section class="profile-card">
+            <img src="data:image/svg+xml;utf8,<svg xmlns='http://w3.org' width='160' height='160' viewBox='0 0 24 24' fill='%23eef2ff' stroke='%233b5bdb' stroke-width='1.5' stroke-linecap='round' stroke-linejoin='round'><circle cx='12' cy='8' r='4'/><path d='M4 20c0-4 4-6 8-6s8 2 8 6'/></svg>" alt="Аватар автора" class="avatar">
+            <div class="profile-text">
+                <h2>Обо мне и моих достижениях</h2>
+                <p>Я изучаю разработку веб-приложений на Python, аналитику данных и проектирование пользовательских интерфейсов. За время обучения я научился создавать серверную логику, верстать страницы и работать с базами данных.</p>
+            </div>
+        </section>
+
+        <section class="skills-section">
+            <h2>Мои ключевые навыки</h2>
+            <ul class="skills-list">
+                <li>Разработка веб-приложений на Python и Flask</li>
+                <li>Верстка страниц с использованием семантических тегов HTML5</li>
+                <li>Стилизация интерфейсов и адаптивная сетка на CSS3</li>
+                <li>Анализ данных, работа с таблицами и автоматизация отчётов</li>
+            </ul>
+        </section>
+
+        <section class="progress-section">
+            <h2>Прогресс изучения дисциплины</h2>
+            <div class="table-wrapper">
+                <table>
+                    <thead>
+                        <tr>
+                            <th>Тема 1. Основы Python</th>
+                            <th>Тема 2. Веб-разработка (Flask, HTML, CSS)</th>
+                            <th>Тема 3. Базы данных и SQL</th>
+                            <th>Тема 4. Работа с API</th>
+                            <th>Тема 5. Авторизация и безопасность</th>
+                            <th>Тема 6. Тестирование кода</th>
+                            <th>Тема 7. Деплой проекта</th>
+                            <th>Тема 8. Итоговый проект</th>
+                        </tr>
+                    </thead>
+                    <tbody>
+                        <tr>
+                            <td>Выполнение темы: 100%</td>
+                            <td>Выполнение темы: 100%</td>
+                            <td>—</td>
+                            <td>—</td>
+                            <td>—</td>
+                            <td>—</td>
+                            <td>—</td>
+                            <td>—</td>
+                        </tr>
+                        <tr>
+                            <td>Выполнение ДЗ: 100%</td>
+                            <td>Выполнение ДЗ: 95%</td>
+                            <td>—</td>
+                            <td>—</td>
+                            <td>—</td>
+                            <td>—</td>
+                            <td>—</td>
+                            <td>—</td>
+                        </tr>
+                        <tr>
+                            <td>Комментарий: Освоен базовый синтаксис и структуры данных</td>
+                            <td>Комментарий: Создано первое приложение-блог со стилями</td>
+                            <td>—</td>
+                            <td>—</td>
+                            <td>—</td>
+                            <td>—</td>
+                            <td>—</td>
+                            <td>—</td>
+                        </tr>
+                    </tbody>
+                </table>
+            </div>
+        </section>
+    </main>
+
+    <footer class="footer">
+        <p>© 2026 Учебный блог на Flask</p>
+    </footer>
+</body>
+</html>
